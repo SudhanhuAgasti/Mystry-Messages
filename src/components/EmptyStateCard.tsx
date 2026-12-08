@@ -18,12 +18,12 @@ export function EmptyStateCard({
   isEndState = false,
 }: EmptyStateCardProps) {
   return (
-    <div className="relative w-full max-w-[300px] sm:max-w-[320px] md:max-w-[310px] lg:max-w-[320px] mx-auto select-none my-1">
+    <div className="relative w-full max-w-75 sm:max-w-[320px] md:max-w-77.5 lg:max-w-[320px] mx-auto select-none my-1">
       {/* Outer Floating Shadow */}
       <div className="absolute inset-0 bg-amber-500/10 blur-xl rounded-[24px] pointer-events-none" />
 
       {/* Main Playing Card: Rich Creamy Blue with Solid Black Border */}
-      <div className="relative z-10 w-full h-95 sm:h-[400px] md:h-[350px] lg:h-[370px] rounded-[22px] bg-gradient-to-b from-[#e3f2fd] via-[#bbdefb] to-[#90caf9] border-[2.5px] border-black p-4 sm:p-5 shadow-[0_12px_32px_rgba(0,0,0,0.8)] flex flex-col justify-between overflow-hidden">
+      <div className="relative z-10 w-full h-95 sm:h-100 md:h-[350px] lg:h-[370px] rounded-[22px] bg-gradient-to-b from-[#e3f2fd] via-[#bbdefb] to-[#90caf9] border-[2.5px] border-black p-4 sm:p-5 shadow-[0_12px_32px_rgba(0,0,0,0.8)] flex flex-col justify-between overflow-hidden">
         
         {/* Lined Notebook Stationery Paper Texture */}
         <div 
