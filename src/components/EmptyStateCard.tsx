@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import { RefreshCcw, Sparkles, MessageSquareDashed, Share2 } from 'lucide-react';
+import { RefreshCcw, MessageSquareDashed, Share2 } from 'lucide-react';
 import { Button } from './ui/button';
 
 interface EmptyStateCardProps {
@@ -23,7 +23,7 @@ export function EmptyStateCard({
       <div className="absolute inset-0 bg-amber-500/10 blur-xl rounded-[24px] pointer-events-none" />
 
       {/* Main Playing Card: Rich Creamy Blue with Solid Black Border */}
-      <div className="relative z-10 w-full h-[380px] sm:h-[400px] md:h-[350px] lg:h-[370px] rounded-[22px] bg-gradient-to-b from-[#e3f2fd] via-[#bbdefb] to-[#90caf9] border-[2.5px] border-black p-4 sm:p-5 shadow-[0_12px_32px_rgba(0,0,0,0.8)] flex flex-col justify-between overflow-hidden">
+      <div className="relative z-10 w-full h-95 sm:h-[400px] md:h-[350px] lg:h-[370px] rounded-[22px] bg-gradient-to-b from-[#e3f2fd] via-[#bbdefb] to-[#90caf9] border-[2.5px] border-black p-4 sm:p-5 shadow-[0_12px_32px_rgba(0,0,0,0.8)] flex flex-col justify-between overflow-hidden">
         
         {/* Lined Notebook Stationery Paper Texture */}
         <div 
@@ -46,8 +46,7 @@ export function EmptyStateCard({
         {/* TOP SECTION: Clean Badge */}
         <div className="relative z-10 flex items-center justify-between">
           <span className="px-3 py-1 rounded-full bg-black text-amber-300 text-xs font-black uppercase tracking-wider shadow-sm flex items-center gap-1.5">
-            <Sparkles className="w-3.5 h-3.5 text-amber-300" />
-            <span>{isEndState ? 'End of Feed' : 'Inbox Empty'}</span>
+                        <span>{isEndState ? 'End of Feed' : 'Inbox Empty'}</span>
           </span>
 
           <span className="text-[10px] font-black text-black/70 uppercase tracking-widest bg-black/10 px-2 py-0.5 rounded-full border border-black/15">
@@ -58,7 +57,7 @@ export function EmptyStateCard({
         {/* CENTER SECTION: Stylish Empty / End Message Content */}
         <div className="relative z-10 my-auto py-3 px-2 flex flex-col items-center justify-center text-center space-y-3">
           <div className="w-12 h-12 rounded-2xl bg-black/10 border border-black/20 flex items-center justify-center text-black shadow-inner">
-            <MessageSquareDashed className="w-6 h-6 stroke-[2]" />
+            <MessageSquareDashed className="w-6 h-6 stroke-2" />
           </div>
 
           <div className="w-10 h-0.5 bg-black/30 rounded-full" />
@@ -67,7 +66,7 @@ export function EmptyStateCard({
             <h3 className="text-xl sm:text-2xl font-black text-black tracking-tight font-serif">
               {isEndState ? 'No More Messages!' : 'No Messages Yet!'}
             </h3>
-            <p className="text-xs sm:text-[13px] font-bold text-black/75 max-w-[240px] leading-relaxed mx-auto italic">
+            <p className="text-xs sm:text-[13px] font-bold text-black/75 max-w-60 leading-relaxed mx-auto italic">
               {isEndState
                 ? 'You have scrolled through all your secret drops. Please refresh or check back later!'
                 : 'Share your secret board link with friends on Instagram, WhatsApp, or Twitter to receive anonymous drops!'}
