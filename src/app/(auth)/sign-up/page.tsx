@@ -131,10 +131,10 @@ export default function SignUpForm() {
 
         {/* Crown Header */}
         <div className="text-center space-y-2">
-          <div className="inline-flex p-2.5 rounded-xl bg-gradient-to-br from-amber-400 to-yellow-600 shadow-lg shadow-amber-500/20 mb-2">
+          <div className="inline-flex p-2.5 rounded-xl bg-linear-to-br from-amber-400 to-yellow-600 shadow-lg shadow-amber-500/20 mb-2">
             <Crown className="w-6 h-6 text-black" />
           </div>
-          <h1 className="text-3xl font-extrabold tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-amber-200 via-yellow-400 to-amber-500">
+          <h1 className="text-3xl font-extrabold tracking-tight text-transparent bg-clip-text bg-linear-to-r from-amber-200 via-yellow-400 to-amber-500">
             Join True Feedback
           </h1>
           <p className="text-xs text-neutral-400">
@@ -227,7 +227,7 @@ export default function SignUpForm() {
             <Button
               type="submit"
               disabled={isSubmitting}
-              className="w-full bg-gradient-to-r from-amber-400 via-yellow-500 to-amber-500 hover:from-amber-300 hover:to-yellow-400 text-black font-bold py-5 rounded-xl shadow-lg shadow-amber-500/10 border-0 mt-2 text-sm transition"
+              className="w-full bg-linear-r from-amber-400 via-yellow-500 to-amber-500 hover:from-amber-300 hover:to-yellow-400 text-black font-bold py-5 rounded-xl shadow-lg shadow-amber-500/10 border-0 mt-2 text-sm transition"
             >
               {isSubmitting ? (
                 <>
